@@ -1,0 +1,21 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+ WriteFile
+ LoadLibraryExW
+ GetProcAddress
+ GetLastError
+ FreeLibrary
+ ExitProcess
+ GetModuleHandleW
+ GetEnvironmentVariableW
+ CreateFileW
+ CloseHandle
+GetModuleFileNameW
+GetPrivateProfileIntW
+GetPrivateProfileStringW
+WritePrivateProfileStringW
+CreateMutexW
+Sleep
+GetCommandLineW
+
+GetUserDefaultUILanguage

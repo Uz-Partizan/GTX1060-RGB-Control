@@ -1,0 +1,6 @@
+Protocol reference: OpenRGB GigabyteRGBFusionGPUController.cpp/.h, Adam Honse, GPL-2.0-or-later.
+See NOTICE.md in distribution.
+Exact PCI target: 10DE:1C02 / 1458:3742. NVIDIA NvAPI I2C port 1, non-DDC, 7-bit address 0x48.
+Color: 40 R G B. Save: AA 00 00 00. Each byte is a separate SMBus transaction.
+The v1.3 transport was reused unchanged except the version string. The user reported v1.3 works on the target after successful white persistence and normal FAN STOP with v1.2. No other hardware compatibility is claimed.
+Successful transport is not proof of the LED state. Check visually. A failed or partial transfer is not automatically retried. The save preflight uses the conservative zero/last RGB byte check from v1.3.

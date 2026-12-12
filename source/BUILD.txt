@@ -1,0 +1,7 @@
+Build (Windows x64 or cross-compile): LLVM clang and lld-link.
+On Windows run BUILD.cmd from a shell with LLVM on PATH.
+The included app.res is generated from make_icon.py (Python + Pillow).
+Linux mock transport tests: clang -O2 mock_test.c -o mock_test
+Run ./mock_test sequence or ./mock_test MODE SCENARIO RGBHEX.
+See TEST_RESULTS.txt for all 47 successful scenarios/steps.
+These tests do not exercise Windows GUI, registry or actual hardware.
