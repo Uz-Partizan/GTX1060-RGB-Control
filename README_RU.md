@@ -1,6 +1,6 @@
 # GTX1060 RGB Control 2.2
 
-**[Скачать 2.2 для Windows x64 (ZIP, предварительная версия)](https://github.com/Uz-Partizan/GTX1060-RGB-Control/releases/download/v2.2/GTX1060_RGB_Control_v22.zip)**
+**[Скачать 2.2 для Windows x64 (ZIP)](https://github.com/Uz-Partizan/GTX1060-RGB-Control/releases/download/v2.2/GTX1060_RGB_Control_v22.zip)**
 
 [English](README.md)
 
@@ -18,7 +18,7 @@
 ## Совместимость
 
 - Только PCI ID `10DE:1C02 / 1458:3742`.
-- Windows 10 x64 (алгоритм проверен в v1.3). Windows 11 и интерфейс v2.2 пока не проверены.
+- Windows x64. Автор проверил версию 2.2 на указанной видеокарте. В [отчёте](source/TEST_RESULTS.txt) отдельно приведены результаты 47 проверок на имитаторе.
 - EXE без цифровой подписи. Не отключайте защиту Windows. При ошибке передачи перезагрузите ПК перед повторной попыткой. Другие модели не поддерживаются.
 
 GPL-2.0-or-later. [Источники](NOTICE.md). Независимый проект, не связанный с Gigabyte или NVIDIA.

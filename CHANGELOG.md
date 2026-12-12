@@ -1,11 +1,11 @@
 # Changelog
 
-## 2.2 — pre-release
+## 2.2
 
 - Optional support button opens the author’s Boosty page in the default browser.
 - Added donation links and GitHub funding configuration.
 - Hardware transport and save logic unchanged.
-- Native Windows UI and browser launch validation pending.
+- The author confirmed testing of version 2.2 on the supported card.
 
 ## 2.1 — pre-release
 

@@ -1,6 +1,6 @@
 # GTX1060 RGB Control 2.2
 
-**[Download 2.2 for Windows x64 (ZIP, pre-release)](https://github.com/Uz-Partizan/GTX1060-RGB-Control/releases/download/v2.2/GTX1060_RGB_Control_v22.zip)**
+**[Download 2.2 for Windows x64 (ZIP)](https://github.com/Uz-Partizan/GTX1060-RGB-Control/releases/download/v2.2/GTX1060_RGB_Control_v22.zip)**
 
 [Русский](README_RU.md)
 
@@ -18,7 +18,7 @@ Independent RGB lighting control for **Gigabyte GTX 1060 D5 3G (GV-N1060D5-3GD)*
 ## Compatibility
 
 - PCI ID `10DE:1C02 / 1458:3742` only.
-- Windows 10 x64 (core hardware-tested in v1.3). Windows 11 and v2.2 UI are untested.
+- Windows x64. The author tested version 2.2 on the supported card. The test log in [source/TEST_RESULTS.txt](source/TEST_RESULTS.txt) covers 47 simulated checks.
 - Unsigned executable. Do not bypass Windows security. If a transfer fails, restart before retrying. Other cards are not supported.
 
 GPL-2.0-or-later. [Credits](NOTICE.md). Independent project, not affiliated with Gigabyte or NVIDIA.
